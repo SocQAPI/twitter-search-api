@@ -1,13 +1,13 @@
 # Twitter Search API examples for SocQ
 
-[![Twitter Search API](https://img.shields.io/badge/API-Twitter%20Search%20API-F64C31)](https://socq.ai/apis/x/search?utm_source=github&utm_medium=repository&utm_campaign=twitter-search-api)
+[![Twitter Search API](https://img.shields.io/badge/API-Twitter%20Search%20API-F64C31)](https://socq.ai/apis/x?utm_source=github&utm_medium=repository&utm_campaign=twitter-search-api)
 [![API documentation](https://img.shields.io/badge/Docs-docs.socq.ai-111827)](https://docs.socq.ai)
 [![License: MIT](https://img.shields.io/badge/License-MIT-2563EB)](LICENSE)
 [![Check examples](https://github.com/SocQAPI/twitter-search-api/actions/workflows/check.yml/badge.svg)](https://github.com/SocQAPI/twitter-search-api/actions/workflows/check.yml)
 
 Search public X posts with one focused expression, choose latest or top ordering, and receive matching content, authors, engagement, media, entities, and source-query context.
 
-[Try Twitter Search API](https://socq.ai/apis/x/search?utm_source=github&utm_medium=repository&utm_campaign=twitter-search-api)
+[Try Twitter Search API](https://socq.ai/apis/x?utm_source=github&utm_medium=repository&utm_campaign=twitter-search-api)
 · [Get an API key](https://socq.ai/dashboard/api-key?utm_source=github&utm_medium=repository&utm_campaign=twitter-search-api)
 · [Documentation](https://docs.socq.ai)
 · [All SocQ examples](https://github.com/SocQAPI/socq-examples)
