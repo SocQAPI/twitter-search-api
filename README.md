@@ -7,6 +7,8 @@
 
 Search public X posts with one focused expression, choose latest or top ordering, and receive matching content, authors, engagement, media, entities, and source-query context.
 
+> **Need a ready-made app?** [Open Social Listening](https://github.com/SocQAPI/open-social-listening) is a free, open-source social listening tool you host yourself, built on SocQ search endpoints. It tracks brand, competitor and topic mentions on Reddit, X, YouTube, TikTok, news and the web.
+
 [Try Twitter Search API](https://socq.ai/apis/x/search?utm_source=github&utm_medium=repository&utm_campaign=twitter-search-api)
 · [Get an API key](https://socq.ai/dashboard/api-key?utm_source=github&utm_medium=repository&utm_campaign=twitter-search-api)
 · [Documentation](https://docs.socq.ai)
